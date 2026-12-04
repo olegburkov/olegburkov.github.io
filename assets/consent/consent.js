@@ -6,7 +6,7 @@
    - Change the measurement ID below. Increase REVISION when you change the cookies or texts:
      every visitor will then be asked again. */
 
-const GA_ID = 'G-XXXXXXXXXX';   // <-- your GA4 measurement ID (Admin > Data streams)
+const GA_ID = 'G-YFM2GEV78P';   // <-- your GA4 measurement ID (Admin > Data streams)
 const REVISION = 1;             // <-- raise by 1 after changing tools, cookies or banner texts
 
 (function () {
