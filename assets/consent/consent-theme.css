@@ -1,0 +1,28 @@
+/* Cookie banner in the site's colours and fonts */
+#cc-main{
+  --cc-font-family:"Instrument Sans",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --cc-modal-border-radius:22px;
+  --cc-btn-border-radius:999px;
+  --cc-primary-color:#0f1440;
+  --cc-secondary-color:#565c7a;
+  --cc-link-color:#2536c9;
+  --cc-btn-primary-bg:#2536c9;
+  --cc-btn-primary-color:#fff;
+  --cc-btn-primary-border-color:#2536c9;
+  --cc-btn-primary-hover-bg:#18249a;
+  --cc-btn-primary-hover-border-color:#18249a;
+  --cc-btn-secondary-bg:#eceffd;
+  --cc-btn-secondary-color:#0f1440;
+  --cc-btn-secondary-border-color:#eceffd;
+  --cc-btn-secondary-hover-bg:#dfe3fb;
+  --cc-btn-secondary-hover-border-color:#dfe3fb;
+  --cc-toggle-on-bg:#2536c9;
+  --cc-separator-border-color:#dfe2f1;
+  --cc-cookie-category-block-bg:#f6f7fc;
+  --cc-cookie-category-block-border:#dfe2f1;
+  --cc-cookie-category-block-hover-bg:#eceffd;
+}
+#cc-main .cm__title,#cc-main .pm__title{font-family:Spectral,Georgia,serif;font-weight:300;letter-spacing:-.01em}
+#cc-main .cm__title{font-size:24px}
+#cc-main .pm__title{font-size:26px}
+#cc-main .cm__btn,#cc-main .pm__btn{font-weight:600}
