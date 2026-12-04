@@ -1,20 +1,465 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Oleg Burkov | Personal Website</title>
-  <style>
-    body { font-family: Arial, sans-serif; max-width: 750px; margin: 80px auto; padding: 20px; line-height: 1.6; color: #333; }
-    h1 { color: #234b75; }
-    a { color: #1768ac; }
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Oleg Burkov, marketing consultant</title>
+<link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/spectral-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+<link rel="stylesheet" href="assets/site.css">
+<link rel="stylesheet" href="assets/consent/cookieconsent.css">
+<link rel="stylesheet" href="assets/consent/consent-theme.css">
 </head>
 <body>
-  <h1>Welcome to my website!</h1>
-  <h2>Oleg Burkov</h2>
-  <p>This is my personal website, hosted on GitHub Pages.</p>
-  <p>I will share more about my work, interests and projects here.</p>
-  <p><a href="https://github.com/olegburkov">My GitHub profile</a></p>
+
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="#top">Oleg Burkov</a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="#help">How I help</a>
+      <a href="#cases">Case studies</a>
+      <a href="about.html">About</a>
+      <a href="https://diacritics.substack.com/">Blog</a>
+      <div class="lang-m" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en">English</a><span class="soon" lang="pl" aria-disabled="true">Polski <small>soon</small></span></div>
+    </nav>
+    <div class="lang" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en" title="English">EN</a><span class="soon" lang="pl" title="Polish version coming soon" aria-disabled="true">PL</span></div>
+    <a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Let's talk<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="wrap hero-in">
+      <div class="copy">
+        <h1 class="d1">I help companies enter <em>new markets</em> and grow there.</h1>
+        <p class="lead">I am a marketing consultant and startup advisor. I help founders and marketing teams launch in new countries and grow there, with a plan a small team can actually run.</p>
+        <div class="btns">
+          <a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a>
+          <a class="ghost" href="#cases">See case studies</a>
+        </div>
+      </div>
+      <div class="portrait">
+        <div class="portrait-frame"><img src="assets/oleg-home.webp" srcset="assets/oleg-home-600.webp 600w, assets/oleg-home.webp 900w" sizes="(max-width:900px) 80vw, 440px" width="900" height="1125" alt="Oleg Burkov"></div>
+      </div>
+    </div>
+    <div class="wrap hero-foot">
+      <ul class="facts">
+        <li><b class="d3">15 years</b><span>in market entry and growth</span></li>
+        <li><b class="d3">10 markets</b><span>Europe, Türkiye, Central Asia</span></li>
+        <li><b class="d3">Canva, Brainly, Movavi</b><span>where I built my experience</span></li>
+        <li><b class="d3">Kraków</b><span>working remotely, worldwide</span></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="mapband">
+    <div class="wrap">
+      <div class="maphead">
+        <h2 class="d2">Markets I have <em>launched</em> and grown</h2>
+        <p class="lead">From my base in Kraków, I have worked on market entry and growth in Western Europe, Central and Eastern Europe, Türkiye and Central Asia.</p>
+      </div>
+      <div class="mapcard">
+        <div class="fig"><svg id="map" viewBox="0 0 1000 470" role="img" aria-label="Map of markets connected to my home base in Kraków: Poland, Spain, France, the Netherlands, Germany, Italy, Türkiye, Central Asia, and Russia as past experience."></svg></div>
+        <ul class="chips" id="chips"></ul>
+        <div class="maplegend">
+          <span><i></i>Launched or grown</span>
+          <span><i class="dot"></i>Past experience, not taking new projects</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="band soft-grad" id="help">
+    <div class="wrap">
+      <div class="shead">
+        <h2 class="d2">Where I can <em>help</em></h2>
+        <p class="lead">I work on the parts that decide whether a market works: the plan, the channels, the local details and the partners.</p>
+      </div>
+      <ul class="services">
+        <li class="service">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m15.6 8.4-2.1 5.1-5.1 2.1 2.1-5.1z"/></svg></span>
+          <h3 class="d3">Market entry</h3>
+          <div class="body">
+            <p>Research, market sizing and a go-to-market plan that a small team can actually run. Which channels, which partners, what to test first.</p>
+            <ul class="tags"><li>Market research and sizing</li><li>Go-to-market plan</li><li>First tests</li></ul>
+          </div>
+        </li>
+        <li class="service">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.5 5h17l-6.5 7.5v5.5l-4 2v-7.5z"/></svg></span>
+          <h3 class="d3">Growth diagnosis</h3>
+          <div class="body">
+            <p>I find where your funnel breaks, from the first visit to signup, activation and payment, and tell you what to fix first. A short list of priorities, not a long list of ideas.</p>
+            <ul class="tags"><li>Full-funnel review</li><li>Benchmarks</li><li>Priority list</li></ul>
+          </div>
+        </li>
+        <li class="service">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="13" width="8" height="8" rx="1.8"/><rect x="13" y="13" width="8" height="8" rx="1.8"/><rect x="8" y="3" width="8" height="8" rx="1.8"/></svg></span>
+          <h3 class="d3">Build from zero</h3>
+          <div class="body">
+            <p>Performance marketing, SEO, app store optimisation, lifecycle, brand and community. I use AI agents where they save time and money, so you do not need a big team to start.</p>
+            <ul class="tags"><li>Channel setup</li><li>Creative testing system</li><li>Playbooks your team keeps</li></ul>
+          </div>
+        </li>
+        <li class="service">
+          <span class="ico"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="9" cy="12" r="5.5"/><circle cx="15" cy="12" r="5.5"/></svg></span>
+          <h3 class="d3">Local fit and partnerships</h3>
+          <div class="body">
+            <p>Payments, pricing, invoices, language and content that fit the local market. Plus local and education partners who bring real users in.</p>
+            <ul class="tags"><li>Local payments and pricing</li><li>Localisation</li><li>Distribution partners</li></ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band dark" id="cases">
+    <div class="wrap">
+      <div class="shead">
+        <h2 class="d2">Results from <em>real</em> markets</h2>
+        <p class="lead">Each case shows the problem, what I did and what changed. I share relative numbers, not my former employers' data.</p>
+      </div>
+      <div class="railbar">
+        <a class="textlink" href="case-studies.html">All case studies<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+        <div class="arrows">
+          <button class="arrow" type="button" id="prev" aria-label="Previous case study"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M13 8H4M7.5 4.5 4 8l3.5 3.5"/></svg></button>
+          <button class="arrow" type="button" id="next" aria-label="Next case study"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></button>
+        </div>
+      </div>
+    </div>
+    <!--
+      CASE STUDY CAROUSEL
+      Each card sits between "CASE" and "/CASE" comments.
+      To change the order, move a whole card block up or down.
+      To add a case, copy one block, paste it where you want it, and change the text, flag and link.
+    -->
+    <div class="rail" id="rail" tabindex="0" aria-label="Case studies, scroll sideways">
+        <!-- CASE: Netherlands -->
+        <a class="case" href="cases/netherlands.html">
+          <div class="meta"><span class="flags"><svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-nl" width="24" height="24"/></g></svg></span><div><b>Netherlands</b><br>Canva, 2025 to 2026</div></div>
+          <h3 class="d3">Restarting paid growth after a full stop</h3>
+          <ul class="figs">
+            <li><b>+5%</b><span>signups and trials, every month</span></li>
+            <li><b>−10%</b><span>cost per result, every month</span></li>
+            <li><b>2x</b><span>influencer reach against the goal</span></li>
+          </ul>
+          <span class="go">Read the case study<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
+        </a>
+        <!-- /CASE -->
+        <!-- CASE: Poland, interim Country Manager -->
+        <a class="case" href="cases/poland.html">
+          <div class="meta"><span class="flags"><svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-pl" width="24" height="24"/></g></svg></span><div><b>Poland</b><br>Canva, 2025 to 2026</div></div>
+          <h3 class="d3">Closing the growth gap as interim Country Manager</h3>
+          <ul class="figs wide1">
+            <li><b>10% → 4%</b><span>gap to the user growth goal</span></li>
+            <li><b>+4%</b><span>brand awareness, quarter over quarter</span></li>
+            <li><b>Top 20</b><span>market worldwide in the holiday campaign</span></li>
+          </ul>
+          <span class="go">Read the case study<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
+        </a>
+        <!-- /CASE -->
+        <!-- CASE: Central Asia -->
+        <a class="case" href="cases/central-asia.html">
+          <div class="meta"><span class="flags"><svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-kz" width="24" height="24"/></g></svg><svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-uz" width="24" height="24"/></g></svg><svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-az" width="24" height="24"/></g></svg></span><div><b>Central Asia</b><br>Canva, Aug to Nov 2026</div></div>
+          <h3 class="d3">Three markets, one owner, AI agents for the legwork</h3>
+          <ul class="figs"><li><b>3</b><span>markets, one owner</span></li><li><b>6</b><span>partnerships agreed in two market visits</span></li><li><b>6-step</b><span>AI pipeline, from research to follow-up</span></li></ul>
+          <span class="go">Read the case study<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></span>
+        </a>
+        <!-- /CASE -->
+    </div>
+  </section>
+
+  <section class="band" id="work">
+    <div class="wrap">
+      <div class="shead">
+        <h2 class="d2">Ways to work <em>together</em></h2>
+        <p class="lead">Small, focused projects. You work with me directly, from the first call to the last report.</p>
+      </div>
+      <!--
+        WAYS TO WORK TOGETHER
+        Each option sits between "OPTION" comments. Move a block to change the order, copy one to add a new option.
+        The grid fits 3 per row on desktop, 2 on tablets and 1 on phones.
+      -->
+      <div class="offers">
+        <!-- OPTION: Market entry sprint -->
+        <article class="offer main">
+          <div class="top-row"><h3 class="d3">Market entry sprint</h3><span class="pill">4 to 6 weeks</span></div>
+          <p>For companies planning to launch in a new country.</p>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Market research and sizing</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Competitor, channel and partner review</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>A go-to-market plan and the first tests</li>
+          </ul>
+        </article>
+        <!-- OPTION: Growth diagnosis -->
+        <article class="offer">
+          <div class="top-row"><h3 class="d3">Growth diagnosis</h3><span class="pill">2 to 3 weeks</span></div>
+          <p>For a market or product that grows slower than it should.</p>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Full-funnel review, from visit to payment</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Comparison with peer markets</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Clear priorities and a simple plan</li>
+          </ul>
+        </article>
+        <!-- OPTION: Advisory -->
+        <article class="offer">
+          <div class="top-row"><h3 class="d3">Advisory</h3><span class="pill">Monthly</span></div>
+          <p>For founders and marketing teams who want a senior partner.</p>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Regular sessions with you and your team</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Hands-on help with launches and partners</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Support with agencies and hiring</li>
+          </ul>
+        </article>
+        <!-- OPTION: Channel launch -->
+        <article class="offer">
+          <div class="top-row"><h3 class="d3">Channel launch</h3><span class="pill">4 to 8 weeks</span></div>
+          <p>For teams that need a new channel set up and working.</p>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Performance marketing, SEO, app stores or lifecycle</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>A creative testing system</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>A playbook your team keeps</li>
+          </ul>
+        </article>
+        <!-- OPTION: Positioning and competitors -->
+        <article class="offer">
+          <div class="top-row"><h3 class="d3">Positioning and competitors</h3><span class="pill">2 to 4 weeks</span></div>
+          <p>For products that need a clear place in the market before they spend on marketing.</p>
+          <ul>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Competitor and customer research</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Your unique selling points</li>
+            <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Positioning and messages that guide the rest of your marketing</li>
+          </ul>
+        </article>
+        <!-- OPTION: Your own challenge -->
+        <article class="offer ask">
+          <div class="top-row"><h3 class="d3">Your own <em>challenge</em></h3><span class="pill">Flexible</span></div>
+          <p>Something that does not fit the boxes above? Tell me more. I love challenges, and the unusual ones are often the most interesting.</p>
+          <a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a>
+        </article>
+      </div>
+      <div class="fit">
+        <h3 class="d3">Who I work <em>best</em> with</h3>
+        <ul>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Founders and teams who are building something new</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Consumer, education, e‑commerce, marketplaces, travel and local services</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Teams entering Central and Eastern Europe, Türkiye or Central Asia</li>
+          <li><svg viewBox="0 0 20 20" aria-hidden="true"><path d="m4 10.5 4 4 8-9"/></svg>Companies that want a senior partner, not a big agency</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section class="band soft-grad">
+    <div class="wrap howgrid">
+      <div class="shead">
+        <h2 class="d2">How I <em>work</em></h2>
+        <p class="lead">Four rules I learned from launching and growing markets, and still follow with every client.</p>
+      </div>
+      <ul class="principles">
+        <li><h3 class="d3">Find the cause before spending money</h3><p>Most growth problems are not about the media budget. I check the whole funnel first.</p></li>
+        <li><h3 class="d3">Test small, then scale what works</h3><p>Cheap tests first, clear rules for winners, then more budget where the numbers prove it.</p></li>
+        <li><h3 class="d3">Fix the basics before buying reach</h3><p>Local payments, invoices, pricing and language often bring more growth than a new campaign.</p></li>
+        <li><h3 class="d3">Connect marketing to revenue</h3><p>I measure paying customers and cost per result, not likes and impressions.</p></li>
+      </ul>
+    </div>
+  </section>
+
+  <section class="band" id="about">
+    <div class="wrap about">
+      <div class="copytext">
+        <h2 class="d2">Hi, I am <em>Oleg</em></h2>
+        <p class="lead" style="margin-top:22px">I was born in Russia and live in Kraków, Poland. For 15 years I have worked in marketing, entering new markets and growing them at Movavi, Brainly and Canva.</p>
+        <p>Much of my work became playbooks that other markets reused: education campaigns, community-led content and partnership pipelines. In my last role I ran a cluster of emerging markets alone, using AI agents instead of a local team.</p>
+        <p>I prefer small, focused projects where I can see the result. I use AI every day as a tool, and I care about real customers and real revenue.</p>
+        <ul class="langs" aria-label="Languages"><li>Russian, native</li><li>English, fluent</li><li>Polish, fluent</li></ul>
+        <a class="textlink" href="about.html">More about me<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+      </div>
+      <div class="timecard">
+        <h3>Experience</h3>
+        <ol class="timeline">
+          <li><time>Since December 2026</time><b>Founder, Semiomarketing</b><span>My own consultancy</span></li>
+          <li><time>2026</time><b>Market Launcher, Central Asia</b><span>Canva</span></li>
+          <li><time>2025 to 2026</time><b>Country Manager, Poland (interim)</b><span>Canva</span></li>
+          <li><time>2022 to 2025</time><b>Growth Marketing Lead, Europe</b><span>Canva</span></li>
+          <li><time>2019 to 2022</time><b>Country Lead, Russia</b><span>Canva</span></li>
+          <li><time>2015 to 2019</time><b>Country Lead, Russia</b><span>Brainly, Kraków</span></li>
+          <li><time>2011 to 2015</time><b>PR Manager, Head of Social Media</b><span>Movavi</span></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <section class="band dark closing" id="contact">
+    <div class="wrap">
+      <h2 class="d2">Tell me where your growth is <em>stuck</em></h2>
+      <p class="lead">Share your market, your goal and what is not working yet. I will reply personally with first thoughts and next steps.</p>
+      <div class="btns"><a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a></div>
+      <span class="mail">Prefer email? <a href="mailto:oleg.burkov@gmail.com">oleg.burkov@gmail.com</a></span>
+    </div>
+  </section>
+</main>
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="index.html">Oleg Burkov</a>
+        <p>Marketing consultant and startup advisor. Market entry and growth for companies building something new.</p>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul><li><a href="index.html#help">How I help</a></li><li><a href="case-studies.html">Case studies</a></li><li><a href="about.html">About</a></li><li><a href="https://diacritics.substack.com/">Blog</a></li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul><li><a href="mailto:oleg.burkov@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/oleg-burkov/">LinkedIn</a></li><li><a href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a></li></ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul><li><a href="legal.html">Privacy and cookies</a></li><li><a href="legal.html#terms">Terms of use</a></li><li><a href="legal.html#pl">Wersja polska</a></li><li><button class="footbtn" type="button" data-cc="show-preferencesModal">Cookie settings</button></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Oleg Burkov Semiomarketing</span>
+      <span>ul. Filarecka 13/4, 30-110 Kraków, Poland</span>
+      <span>NIP 6772482976</span>
+      <span>REGON 522911625</span>
+    </div>
+  </div>
+</footer>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath>
+    <symbol id="f-pl" viewBox="0 0 24 24"><rect width="24" height="12" fill="#fff"/><rect y="12" width="24" height="12" fill="#dc143c"/></symbol>
+    <symbol id="f-es" viewBox="0 0 24 24"><rect width="24" height="24" fill="#c60b1e"/><rect y="6" width="24" height="12" fill="#ffc400"/></symbol>
+    <symbol id="f-fr" viewBox="0 0 24 24"><rect width="8" height="24" fill="#0055a4"/><rect x="8" width="8" height="24" fill="#fff"/><rect x="16" width="8" height="24" fill="#ef4135"/></symbol>
+    <symbol id="f-nl" viewBox="0 0 24 24"><rect width="24" height="8" fill="#ae1c28"/><rect y="8" width="24" height="8" fill="#fff"/><rect y="16" width="24" height="8" fill="#21468b"/></symbol>
+    <symbol id="f-de" viewBox="0 0 24 24"><rect width="24" height="8" fill="#111"/><rect y="8" width="24" height="8" fill="#dd0000"/><rect y="16" width="24" height="8" fill="#ffce00"/></symbol>
+    <symbol id="f-it" viewBox="0 0 24 24"><rect width="8" height="24" fill="#009246"/><rect x="8" width="8" height="24" fill="#fff"/><rect x="16" width="8" height="24" fill="#ce2b37"/></symbol>
+    <symbol id="f-tr" viewBox="0 0 24 24"><rect width="24" height="24" fill="#e30a17"/><circle cx="10" cy="12" r="6" fill="#fff"/><circle cx="11.5" cy="12" r="4.8" fill="#e30a17"/><path fill="#fff" d="m15.6 12 3.4-1.1-2.1 2.9v-3.6l2.1 2.9z"/></symbol>
+    <symbol id="f-ru" viewBox="0 0 24 24"><rect width="24" height="8" fill="#fff"/><rect y="8" width="24" height="8" fill="#0039a6"/><rect y="16" width="24" height="8" fill="#d52b1e"/></symbol>
+    <symbol id="f-kz" viewBox="0 0 24 24"><rect width="24" height="24" fill="#00afca"/><circle cx="12" cy="10.5" r="3.4" fill="#fec50c"/><path d="M6.5 15.5q5.5 3 11 0" stroke="#fec50c" stroke-width="1.4" fill="none"/></symbol>
+    <symbol id="f-uz" viewBox="0 0 24 24"><rect width="24" height="8" fill="#0099b5"/><rect y="8" width="24" height="8" fill="#fff"/><rect y="16" width="24" height="8" fill="#1eb53a"/><rect y="7.6" width="24" height=".8" fill="#ce1126"/><rect y="15.6" width="24" height=".8" fill="#ce1126"/><circle cx="6" cy="4" r="2.2" fill="#fff"/><circle cx="7" cy="4" r="1.9" fill="#0099b5"/></symbol>
+    <symbol id="f-az" viewBox="0 0 24 24"><rect width="24" height="8" fill="#0092bc"/><rect y="8" width="24" height="8" fill="#e4002b"/><rect y="16" width="24" height="8" fill="#00af66"/><circle cx="11" cy="12" r="2.6" fill="#fff"/><circle cx="11.8" cy="12" r="2.1" fill="#e4002b"/><path fill="#fff" d="m14.6 12 1.6-.55-.95 1.4v-1.7l.95 1.4z"/></symbol>
+  </defs>
+</svg>
+
+<script>
+{
+  const top = document.getElementById('top');
+  const onScroll = () => top.classList.toggle('solid', scrollY > 20);
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+
+  const menu = document.getElementById('menu'), links = document.getElementById('links');
+  menu.addEventListener('click', () => {
+    const open = menu.getAttribute('aria-expanded') !== 'true';
+    menu.setAttribute('aria-expanded', open); links.classList.toggle('open', open);
+    menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    if (open) top.classList.add('solid'); else onScroll();
+  });
+
+
+  // Case carousel
+  const rail = document.getElementById('rail'), prev = document.getElementById('prev'), next = document.getElementById('next');
+  if (rail) {
+    const step = () => { const c = rail.querySelector('.case'); return c ? c.getBoundingClientRect().width + 20 : 400; };
+    const update = () => {
+      const max = rail.scrollWidth - rail.clientWidth - 2;
+      prev.disabled = rail.scrollLeft <= 2; next.disabled = rail.scrollLeft >= max;
+      rail.classList.toggle('mid', rail.scrollLeft > 2); rail.classList.toggle('end', rail.scrollLeft >= max);
+    };
+    const go = d => rail.scrollBy({left: d * step(), behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth'});
+    prev.addEventListener('click', () => go(-1)); next.addEventListener('click', () => go(1));
+    rail.addEventListener('keydown', e => { if (e.key === 'ArrowRight') { e.preventDefault(); go(1); } if (e.key === 'ArrowLeft') { e.preventDefault(); go(-1); } });
+    rail.addEventListener('scroll', update, {passive: true}); addEventListener('resize', update); update();
+  }
+
+  // Map: markets connected to the home base
+  const K = {x: 520, y: 238};
+  const M = [
+    {n: 'Poland', f: ['pl'], x: 548, y: 132, dx: 0, dy: -26, a: 'middle'},
+    {n: 'Netherlands', f: ['nl'], x: 300, y: 150, dx: 0, dy: -26, a: 'middle', b: .06},
+    {n: 'Germany', f: ['de'], x: 418, y: 158, dx: 0, dy: -26, a: 'middle', b: .14},
+    {n: 'France', f: ['fr'], x: 222, y: 262, dx: -24, dy: 5, a: 'end'},
+    {n: 'Spain', f: ['es'], x: 100, y: 382, dx: 0, dy: 36, a: 'middle'},
+    {n: 'Italy', f: ['it'], x: 400, y: 366, dx: 24, dy: 5, a: 'start'},
+    {n: 'Türkiye', f: ['tr'], x: 712, y: 384, dx: 0, dy: 36, a: 'middle'},
+    {n: 'Central Asia', f: ['kz', 'uz'], x: 905, y: 282, dx: 0, dy: 40, a: 'middle'},
+    {n: 'Russia', f: ['ru'], x: 735, y: 92, dx: 24, dy: 5, a: 'start', past: true}
+  ];
+  const svg = document.getElementById('map');
+
+  // A curved route from Kraków that stops at the edge of the flag pin, so no line runs under a pin
+  const route = (m, gap) => {
+    const dx = m.x - K.x, dy = m.y - K.y, len = Math.hypot(dx, dy);
+    const bow = Math.min(90, len * (m.b ?? .28)), nx = dy / len, ny = -dx / len, s = ny < 0 ? 1 : -1;
+    const c = {x: (K.x + m.x) / 2 + nx * bow * s, y: (K.y + m.y) / 2 + ny * bow * s};
+    const at = t => ({x: (1 - t) ** 2 * K.x + 2 * (1 - t) * t * c.x + t * t * m.x, y: (1 - t) ** 2 * K.y + 2 * (1 - t) * t * c.y + t * t * m.y});
+    let lo = 0, hi = 1;
+    for (let i = 0; i < 30; i++) { const mid = (lo + hi) / 2, p = at(mid); Math.hypot(p.x - m.x, p.y - m.y) > gap ? lo = mid : hi = mid; }
+    const t = lo, e = at(t), q = {x: K.x + t * (c.x - K.x), y: K.y + t * (c.y - K.y)};
+    return `M${K.x} ${K.y} Q${q.x.toFixed(1)} ${q.y.toFixed(1)} ${e.x.toFixed(1)} ${e.y.toFixed(1)}`;
+  };
+  const flag = (f, x, y, r, dim) => `<circle cx="${x}" cy="${y}" r="${r * 1.22}" fill="#fff" stroke="#d3d7ec"/><svg x="${x - r}" y="${y - r}" width="${r * 2}" height="${r * 2}" viewBox="0 0 24 24"${dim ? ' opacity=".5"' : ''}><g clip-path="url(#cc)"><use href="#f-${f}" width="24" height="24"/></g></svg>`;
+  const dots = [];
+  for (let gx = 20; gx < 1000; gx += 22) for (let gy = 20; gy < 470; gy += 22) {
+    const d = Math.hypot((gx - 520) / 520, (gy - 235) / 260);
+    if (d < 1) dots.push(`<circle cx="${gx}" cy="${gy}" r="1.4" opacity="${(0.55 * (1 - d)).toFixed(2)}"/>`);
+  }
+  const small = matchMedia('(max-width:640px)');
+  const draw = () => {
+    const sm = small.matches, r = sm ? 30 : 13, kr = sm ? 22 : 11, sw = sm ? 5 : 2.2;
+    svg.setAttribute('viewBox', sm ? '40 40 940 470' : '0 0 1000 470');
+    const pins = m => m.f.length === 2
+      ? flag(m.f[0], m.x - r * .85, m.y, r, m.past) + flag(m.f[1], m.x + r * .85, m.y, r, m.past)
+      : flag(m.f[0], m.x, m.y, r, m.past);
+    const gapFor = m => r * 1.22 + (m.past ? 8 : 4) + (m.f.length === 2 ? r * .6 : 0);
+    svg.innerHTML = `<g fill="#9aa3d6">${dots.join('')}</g>
+      <g>${M.map((m, i) => `<path class="route ${m.past ? 'past' : 'draw'}" data-i="${i}" style="stroke-width:${m.past ? sw * 1.1 : sw}" d="${route(m, gapFor(m))}"/>`).join('')}</g>
+      <g>${M.map(m => pins(m) + (sm ? '' : `<text class="mlbl${m.past ? ' past' : ''}" x="${m.x + m.dx}" y="${m.y + m.dy}" text-anchor="${m.a}">${m.n}</text>`)).join('')}</g>
+      <circle class="pulse" cx="${K.x}" cy="${K.y}" r="${kr * 1.5}" stroke-width="2"/>
+      <circle cx="${K.x}" cy="${K.y}" r="${kr}" fill="#2536c9" stroke="#fff" stroke-width="${sm ? 7 : 4}"/>
+      ${sm ? '' : `<text class="castle" id="k-castle" x="${K.x}" y="${K.y + 44}" aria-hidden="true">🏰</text><text class="mlbl home" id="k-name" x="${K.x}" y="${K.y + 44}">Kraków</text><text class="msub" id="k-sub" x="${K.x}" y="${K.y + 62}">home base</text>`}`;
+  };
+  let animated = false;
+  const grow = () => {
+    if (animated || matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+    animated = true;
+    svg.querySelectorAll('.route.draw').forEach(p => {
+      const L = p.getTotalLength();
+      p.animate([{strokeDasharray: `${L} ${L}`, strokeDashoffset: L}, {strokeDasharray: `${L} ${L}`, strokeDashoffset: 0}],
+        {duration: 1200, delay: 150 + p.dataset.i * 90, easing: 'cubic-bezier(.3,.7,.3,1)', fill: 'backwards'});
+    });
+  };
+  // Castle + name: measured, so the emoji sits centred on the word and the group centres under the dot
+  const placeHome = () => {
+    const c = svg.querySelector('#k-castle'), t = svg.querySelector('#k-name'), u = svg.querySelector('#k-sub');
+    if (!c) return;
+    c.setAttribute('y', K.y + 44);
+    const cb = c.getBBox(), tb = t.getBBox(), gap = 7, w = cb.width + gap + Math.max(tb.width, u.getBBox().width);
+    const left = K.x - w / 2;
+    c.setAttribute('x', left);
+    t.setAttribute('x', left + cb.width + gap);
+    u.setAttribute('x', left + cb.width + gap);
+    c.setAttribute('y', K.y + 44 + ((tb.y + tb.height / 2) - (cb.y + cb.height / 2)) + 1);
+  };
+  const redraw = () => { draw(); placeHome(); };
+  redraw();
+  small.addEventListener('change', redraw);
+  if (document.fonts) document.fonts.ready.then(placeHome);
+  if ('IntersectionObserver' in window) {
+    const io = new IntersectionObserver(es => { if (es.some(e => e.isIntersecting)) { grow(); io.disconnect(); } }, {threshold: .35});
+    io.observe(svg);
+  }
+  const chip = f => `<svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-${f}" width="24" height="24"/></g></svg>`;
+  document.getElementById('chips').innerHTML = '<li class="home"><span aria-hidden="true">🏰</span>Kraków, home base</li>' +
+    M.map(m => `<li class="${m.past ? 'past' : ''}">${m.f.map(chip).join('')}${m.n}</li>`).join('');
+}
+</script>
+<script src="assets/consent/cookieconsent.umd.js"></script>
+<script src="assets/consent/consent.js"></script>
 </body>
 </html>

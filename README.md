@@ -1,2 +1,92 @@
 # olegburkov.github.io
-Fractional Marketing Lead, GTM, ex-Canva
+
+Website of Oleg Burkov, marketing consultant and startup advisor.
+Plain HTML and CSS. No build step. All fonts are self-hosted (no Google Fonts).
+
+## Folder structure
+
+| Path | What it is |
+|---|---|
+| `index.html` | Home page |
+| `about.html` | About page |
+| `case-studies.html` | All case studies |
+| `legal.html` | Privacy policy, cookies and terms of use, in English and Polish |
+| `cases/netherlands.html`, `cases/poland.html`, `cases/central-asia.html` | Case study pages |
+| `assets/site.css` | All website styles (the type rules are at the top) |
+| `assets/fonts/` | Website fonts: Spectral and Instrument Sans, plus `fonts.css` and the licences |
+| `assets/case/` | Case study slides: styles, photos and their own fonts (Newsreader, Inter) |
+| `assets/consent/` | Cookie banner (CookieConsent v3, MIT licence) and the Google Analytics loader in `consent.js` |
+| `assets/logos/` | Logos for the Deep dives tiles on the About page |
+| `.nojekyll` | Tells GitHub Pages to publish the files as they are |
+
+## How the fonts work
+
+Every page has these three lines in `<head>` (pages in `cases/` start the paths with `../`):
+
+```html
+<link rel="preload" href="assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="assets/fonts/spectral-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="assets/fonts/fonts.css">
+```
+
+- `fonts.css` tells the browser where each font file is.
+- The two `preload` lines load the most used fonts first, so the text appears faster.
+- Do not rename or move the font files, or the browser will fall back to Georgia and the system font.
+
+Fonts included: Spectral Light and Regular, with italics, and Instrument Sans (one variable file for weights 400 to 700).
+Both cover Latin and Latin Extended, which includes Polish letters (ą, ę, ł, ż…). They do not include Cyrillic.
+All fonts use the SIL Open Font License 1.1: free for commercial use, and the licence files must stay next to the fonts.
+
+## Update the live site
+
+1. Open https://github.com/olegburkov/olegburkov.github.io
+2. Click **Add file > Upload files**.
+3. Drag in all files and folders from this package, including the `assets` and `cases` folders. If you upload from Finder or Explorer, drag the folders themselves, not only their contents.
+4. Write a short message, for example "Self-host fonts", and click **Commit changes**.
+5. Wait 1 to 2 minutes, then open https://olegburkov.github.io/ and refresh with Cmd+Shift+R (Mac) or Ctrl+F5 (Windows).
+
+## Check that the fonts are self-hosted
+
+1. Open the site in Chrome and press F12 (or right-click > Inspect).
+2. Open the **Network** tab, type `font` in the filter box, and refresh the page.
+3. Every font file should come from `olegburkov.github.io`. Nothing should come from `fonts.googleapis.com` or `fonts.gstatic.com`.
+
+## Add a new case study
+
+Copy one of the files in `cases/`, change the content, then add a card to `case-studies.html` and to the carousel on `index.html`. In the carousel, each card sits between `<!-- CASE: name -->` and `<!-- /CASE -->`, so you can move whole blocks to change the order.
+
+## Google Analytics, Leadfeeder and the cookie banner
+
+**Turn analytics on.** Open `assets/consent/consent.js` and replace `G-XXXXXXXXXX` in the line
+`const GA_ID = 'G-XXXXXXXXXX';` with your measurement ID (Google Analytics > Admin > Data streams > your stream).
+While the placeholder is there, nothing loads.
+
+**How it works.**
+- On the first visit, the banner asks for consent. Accept and Reject have the same weight, as Polish and EU rules expect.
+- Before the visitor clicks Accept, the page sends nothing to Google and sets no analytics cookies.
+- After Accept, `consent.js` loads the Google tag (`gtag.js`). Leadfeeder is a destination inside the same Google tag, so it loads with it.
+- If the visitor later turns analytics off in "Cookie settings", the `_ga` and `_lf...` cookies are deleted and the page reloads.
+- The choice is saved in the `cc_cookie` cookie for 182 days. Then the banner asks again.
+- The banner shows in Polish if the browser language is Polish, otherwise in English.
+- The banner does not show to bots and automated browsers (search engine crawlers). This is normal.
+
+**When you change something.** If you add a new tool, a new cookie or change the banner texts, increase
+`const REVISION = 1;` to 2 and update `legal.html`. Every visitor will be asked again.
+
+**Settings in Google Analytics (Admin).**
+- Data retention: 2 months (Admin > Data collection and modification > Data retention).
+- Google Signals: off. Granular location and device data: off.
+- Accept the data processing terms (Admin > Account settings).
+
+**Leadfeeder (Dealfront).** Keep it connected through the Google tag only. Do not add the separate Leadfeeder tracker script,
+and do not turn on Dealfront's own consent tool: the banner on this site already controls it.
+
+**Enquiry form (AidaForm).** Add a short note under the form: "I use your data to answer your enquiry. Details:
+https://olegburkov.github.io/legal.html". No consent checkbox is needed for this.
+
+## Check that consent works
+
+1. Open the site in a private (incognito) window, press F12, open the **Network** tab and type `google` in the filter.
+2. Before you click anything, there should be no requests.
+3. Click Reject and refresh: still no requests. In **Application > Cookies** you should see only `cc_cookie`.
+4. Click "Cookie settings" in the footer, turn Analytics on and save: you should now see `gtag/js?id=G-...` and, after a moment, `_ga` cookies.

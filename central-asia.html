@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Central Asia case study, Oleg Burkov</title>
+<meta name="description" content="Three markets, one owner: Canva in Kazakhstan, Uzbekistan and Azerbaijan, with AI agents for the legwork.">
+<link rel="preload" href="../assets/fonts/instrument-sans-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="../assets/fonts/spectral-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/fonts/fonts.css">
+<link rel="stylesheet" href="../assets/site.css">
+<link rel="stylesheet" href="../assets/case/case.css">
+<style>
+.deck{--paper:#E8EEE4;--line:#C7D3C1;--muted:#5C665A;--page:#D8E2D2}
+.deck .photo{width:100%;border-radius:18px;object-fit:cover;display:block;box-shadow:0 18px 40px -18px rgba(23,19,15,.45)}
+.deck .mkts{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line)}
+.deck .mkt{padding:22px 22px 0 0}
+.deck .mkt + .mkt{padding-left:24px;border-left:1px solid var(--line)}
+.deck .mkt b{font-family:var(--serif);font-weight:500;font-size:34px;display:block;margin-bottom:6px}
+.deck .mkt span{font-size:19px;line-height:1.35;color:#3d3731;display:block}
+.deck .pipe{display:grid;grid-template-columns:repeat(3,1fr);gap:18px 34px}
+.deck .pipe div{position:relative;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:18px 18px 20px;font-size:21px;line-height:1.32;min-height:150px}
+.deck .pipe div b{display:inline-flex;width:34px;height:34px;border-radius:50%;background:var(--accent);color:#fff;font-size:16px;align-items:center;justify-content:center;margin-bottom:8px}
+.deck .pipe div:not(:nth-child(3n))::after{content:"→";position:absolute;right:-28px;top:40%;font-size:26px;color:var(--accent);font-weight:600}
+.deck .pipe div:nth-child(3)::before{content:"↓";position:absolute;bottom:-26px;right:50%;font-size:24px;color:var(--accent);font-weight:600;display:none}
+.deck .agent{display:grid;grid-template-columns:auto 1fr;gap:18px;align-items:center;background:var(--pop);border:2px solid var(--ink);border-radius:14px;padding:16px 20px;font-size:20px;line-height:1.35}
+.deck .agent b{font-family:var(--serif);font-weight:500;font-size:28px}
+.deck .ticks.sm li{font-size:19px;padding-bottom:10px}
+.deck #a4 .ticks.sm li{font-size:20px;padding-bottom:14px}
+.deck .mkts.big .mkt b{font-size:36px;white-space:nowrap;font-family:var(--serif),"Noto Color Emoji"}
+.deck .mkts.big .mkt span{font-size:21px}
+.deck .cols.big .ticks li{font-size:24px;padding-bottom:22px}
+.deck #a2 .lede{font-size:32px}
+.deck .steps3.big .step{padding:22px 24px 22px 0}
+.deck .steps3.big .step:nth-child(even){padding-left:24px;padding-right:0}
+.deck .steps3.big .step h3{font-size:30px;margin:10px 0 6px}
+.deck .steps3.big .step p{font-size:19px}
+</style>
+<link rel="stylesheet" href="../assets/consent/cookieconsent.css">
+<link rel="stylesheet" href="../assets/consent/consent-theme.css">
+</head>
+<body>
+
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="../index.html">Oleg Burkov</a>
+    <nav class="links" id="links" aria-label="Main">
+      <a href="../index.html#help">How I help</a>
+      <a href="../case-studies.html" aria-current="page">Case studies</a>
+      <a href="../about.html">About</a>
+      <a href="https://diacritics.substack.com/">Blog</a>
+      <div class="lang-m" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en">English</a><span class="soon" lang="pl" aria-disabled="true">Polski <small>soon</small></span></div>
+    </nav>
+    <div class="lang" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en" title="English">EN</a><span class="soon" lang="pl" title="Polish version coming soon" aria-disabled="true">PL</span></div>
+    <a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Let's talk<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
+  </div>
+</header>
+
+<main>
+  <section class="page-hero case-hero">
+    <div class="wrap">
+      <p class="crumbs"><a href="../case-studies.html">Case studies</a> / Central Asia</p>
+      <div class="chero">
+        <div>
+          <ul class="casemeta" aria-label="Project details"><li class="flagchip"><span class="flags"><svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-kz" width="24" height="24"/></g></svg><svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-uz" width="24" height="24"/></g></svg><svg viewBox="0 0 24 24" aria-hidden="true"><g clip-path="url(#cc)"><use href="#f-az" width="24" height="24"/></g></svg></span>Central Asia</li><li>Case 03</li><li>Canva</li><li>Aug to Nov 2026</li></ul>
+          <h1 class="d1">Three markets, one owner. <em>Strategy in weeks, deals in person.</em></h1>
+          <p class="product"><b>Canva</b>Online design platform for teams, education and individuals</p>
+          <p class="lead"><strong>Sole owner of Kazakhstan, Uzbekistan and Azerbaijan</strong> in a new low-resource growth team. AI agents did the legwork; I made the decisions.</p>
+        </div>
+        <figure class="cexhibit">
+          <img class="tall" src="../assets/case/ca-panel.jpg" alt="Oleg Burkov speaking on a startup panel at the Women in Tech Leadership Forum in Tashkent"><figcaption>Panel speaker, Women in Tech Leadership Forum, Tashkent, October 2026</figcaption>
+          <span class="csticker">Under 2 months ✦</span>
+        </figure>
+      </div>
+      <ul class="kpis" aria-label="Key results"><li><b>3</b><span>markets<small>one owner</small></span></li><li><b>6</b><span>partnerships agreed<small>in two market visits</small></span></li><li><b>6-step</b><span>AI pipeline<small>from research to follow-up</small></span></li></ul>
+    </div>
+  </section>
+  <section class="band deckband">
+    <div class="wrap">
+      <div class="shead">
+        <h2 class="d2">The full <em>story</em></h2>
+        <p class="lead">The problem, the strategy, how I worked with AI agents, and the deals made on the ground.</p>
+      </div>
+      <!-- SLIDES: kept as designed. Each slide is one <section class="card">. -->
+      <div class="deck">
+<section class="card" id="a2">
+  <div class="ctop"><span><b>Case 03</b> &nbsp;·&nbsp; Central Asia</span><span>The problem</span></div>
+  <div class="body">
+    <h1 class="sm">Big potential, <span class="mark"><em>hard to unlock.</em></span></h1>
+    <p class="lede">Three very different markets, millions of Canva users, and almost no local marketing. Many people had tried Canva, but far fewer kept using it.</p>
+
+    <div class="mkts big" style="margin-top:48px">
+      <div class="mkt"><b>🇰🇿 Kazakhstan</b><span>iOS-first. Education is the strongest growth area.</span></div>
+      <div class="mkt"><b>🇺🇿 Uzbekistan</b><span>Android-first. The most room to grow.</span></div>
+      <div class="mkt"><b>🇦🇿 Azerbaijan</b><span>Centred on Baku. A strong education base.</span></div>
+    </div>
+
+    <div class="cols big" style="margin-top:60px">
+      <div><h4>What the data showed</h4>
+        <ul class="ticks">
+          <li>Mobile-first: most people meet Canva in the app</li>
+          <li>Many sign up, few stay: conversion, not reach, is the problem</li>
+          <li>Business users are the most promising revenue segment</li>
+          <li>Most users run Canva in Russian</li>
+        </ul></div>
+      <div><h4>My task</h4>
+        <p class="task" style="font-size:36px">Own the whole cluster alone, in a new team built to grow emerging markets with <span class="mark">low resources</span>. Find the biggest growth levers and act on them with AI agents and partners, not headcount.</p></div>
+    </div>
+  </div>
+  <div class="cbot"><span><b style="color:var(--ink);font-weight:600">Oleg Burkov</b> &nbsp;·&nbsp; GTM &amp; Market Expansion</span><span></span></div>
+</section>
+
+<section class="card" id="a3">
+  <div class="ctop"><span><b>Case 03</b> &nbsp;·&nbsp; Central Asia</span><span>The strategy</span></div>
+  <div class="body">
+    <h1 class="sm">Diagnose first. <span class="mark"><em>Then Russian-first and mobile-first.</em></span></h1>
+
+    <div class="steps steps3 big" style="margin-top:38px">
+      <div class="step"><span class="n">01</span><h3>Find the real blockers</h3><p>Data before budget: no spend until the cause is clear.</p></div>
+      <div class="step"><span class="n">02</span><h3>Fix conversion in the app</h3><p>Onboarding, search and templates, built for mobile first.</p></div>
+      <div class="step"><span class="n">03</span><h3>Grow education with partners</h3><p>Scale what already works in Kazakhstan.</p></div>
+      <div class="step"><span class="n">04</span><h3>Three store programmes</h3><p>Not one: iOS leads in Kazakhstan, Android in Uzbekistan.</p></div>
+      <div class="step"><span class="n">05</span><h3>Go after business users</h3><p>The most promising revenue segment in all three markets.</p></div>
+      <div class="step hl"><span class="n">06</span><h3><span class="mark">Russian by default</span></h3><p>One build serves all three markets.</p></div>
+    </div>
+
+    <div class="tl" style="margin-top:34px">
+      <div class="tl-pt"><i></i><b>August</b><span>Data, strategy and roadmap. First AI agents.</span></div>
+      <div class="tl-pt"><i></i><b>September</b><span>Creator and ambassador programmes. Partner outreach.</span></div>
+      <div class="tl-pt on"><i></i><b>October</b><span>Market visits. Partnerships agreed in person.</span></div>
+    </div>
+  </div>
+  <div class="cbot"><span><b style="color:var(--ink);font-weight:600">Oleg Burkov</b> &nbsp;·&nbsp; GTM &amp; Market Expansion</span><span></span></div>
+</section>
+
+<section class="card" id="a4">
+  <div class="ctop"><span><b>Case 03</b> &nbsp;·&nbsp; Central Asia</span><span>How I executed</span></div>
+  <div class="body">
+    <h1 class="sm">AI agents for the legwork. <span class="mark"><em>My judgement for the decisions.</em></span></h1>
+
+    <h4 style="font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin:36px 0 16px">Partnership pipeline: an AI plugin with six skills</h4>
+    <div class="pipe">
+      <div><b>1</b><br>Uses Canva's playbooks for each partnership model</div>
+      <div><b>2</b><br>Researches partnership prospects online</div>
+      <div><b>3</b><br>Scores each one: opportunity vs difficulty</div>
+      <div><b>4</b><br>Logs prospects in the tracker</div>
+      <div><b>5</b><br>Sends outreach with automated follow-ups</div>
+      <div><b>6</b><br>Logs every update back in the tracker</div>
+    </div>
+
+    <div class="agent" style="margin-top:22px"><b>+ Creators scouting agent</b><span>Finds creator and community prospects and runs the first outreach.</span></div>
+
+    <div style="margin-top:28px;border-top:1.5px solid var(--ink);padding-top:20px">
+      <h4 style="font-size:18px;letter-spacing:.08em;text-transform:uppercase;color:var(--muted);font-weight:600;margin-bottom:14px">Also live</h4>
+      <ul class="ticks sm">
+        <li>Canva Creators and Canvassador programmes in all three markets</li>
+        <li>Russian localisation: hired a Language Manager; better product, feature and plan names and landing pages for millions of Russian-speaking users</li>
+        <li>App store localisation experiment across three markets; performance campaigns planned</li>
+      </ul>
+    </div>
+  </div>
+  <div class="cbot"><span><b style="color:var(--ink);font-weight:600">Oleg Burkov</b> &nbsp;·&nbsp; GTM &amp; Market Expansion</span><span></span></div>
+</section>
+
+<section class="card" id="a5">
+  <div class="ctop"><span><b>Case 03</b> &nbsp;·&nbsp; Central Asia</span><span>On the ground</span></div>
+  <div class="body">
+    <h1 class="sm">Then I <span class="mark"><em>got on a plane.</em></span></h1>
+
+    <div class="exhibit" style="margin:30px 0 26px">
+      <div class="duo"><img style="height:350px;object-position:50% 45%" src="../assets/case/ca-astana.jpg" alt="Oleg Burkov in Astana, Kazakhstan"><img style="height:350px;object-position:50% 40%" src="../assets/case/ca-itpark.jpg" alt="Tech park towers in Tashkent, Uzbekistan"></div>
+      <p class="cap"><b>Exhibit</b>Astana, Kazakhstan and Tashkent, Uzbekistan, October 2026</p>
+    </div>
+
+    <div class="cols" style="margin-top:6px">
+      <div><h4>Uzbekistan · Tashkent</h4>
+        <ul class="ticks sm">
+          <li>A national fintech association and the national IT park: Canva coupon promotions for members</li>
+          <li>Panel speaker at the Women in Tech forum</li>
+          <li>Canva Community workshop for prospects</li>
+          <li>Met education partners</li>
+        </ul></div>
+      <div><h4>Kazakhstan · Almaty, Astana</h4>
+        <ul class="ticks sm">
+          <li>National tech hub: Canva special offer for its members</li>
+          <li>A major telco: pitched and negotiated a bundle</li>
+          <li>Three education partners: Canva Education activations</li>
+          <li>Edtech players: wider API and single sign-on integrations</li>
+        </ul></div>
+    </div>
+
+    <div style="margin-top:auto;padding:18px 0 22px">
+      <p class="cclosing" style="font-size:40px">Strategy on paper, agents for scale, <span class="mark"><em>trust in person.</em></span></p>
+      <div class="contact"><a href="https://www.linkedin.com/in/oleg-burkov/">linkedin.com/in/oleg-burkov</a><a href="mailto:oleg.burkov@gmail.com">oleg.burkov@gmail.com</a></div>
+    </div>
+  </div>
+  <div class="cbot"><span><b style="color:var(--ink);font-weight:600">Oleg Burkov</b> &nbsp;·&nbsp; GTM &amp; Market Expansion</span><span></span></div>
+</section>
+      </div>
+    </div>
+  </section>
+  <section class="band">
+    <div class="wrap">
+      <nav class="casepager" aria-label="More case studies"><a href="poland.html"><span>Previous case</span><b>Poland: closing the growth gap</b></a><span></span><a class="all" href="../case-studies.html"><span>See all case studies</span></a></nav>
+    </div>
+  </section>
+  <section class="band dark closing" id="contact">
+    <div class="wrap">
+      <h2 class="d2">Planning a launch in Central Asia or the <em>Caucasus</em>?</h2>
+      <p class="lead">Tell me about your product and your goal. I will reply personally with first thoughts and next steps.</p>
+      <div class="btns"><a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a></div>
+      <span class="mail">Prefer email? <a href="mailto:oleg.burkov@gmail.com">oleg.burkov@gmail.com</a></span>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="../index.html">Oleg Burkov</a>
+        <p>Marketing consultant and startup advisor. Market entry and growth for companies building something new.</p>
+      </div>
+      <div>
+        <h3>Site</h3>
+        <ul><li><a href="../index.html#help">How I help</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../about.html">About</a></li><li><a href="https://diacritics.substack.com/">Blog</a></li></ul>
+      </div>
+      <div>
+        <h3>Contact</h3>
+        <ul><li><a href="mailto:oleg.burkov@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/oleg-burkov/">LinkedIn</a></li><li><a href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a></li></ul>
+      </div>
+      <div>
+        <h3>Legal</h3>
+        <ul><li><a href="../legal.html">Privacy and cookies</a></li><li><a href="../legal.html#terms">Terms of use</a></li><li><a href="../legal.html#pl">Wersja polska</a></li><li><button class="footbtn" type="button" data-cc="show-preferencesModal">Cookie settings</button></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© 2026 Oleg Burkov Semiomarketing</span>
+      <span>ul. Filarecka 13/4, 30-110 Kraków, Poland</span>
+      <span>NIP 6772482976</span>
+      <span>REGON 522911625</span>
+    </div>
+  </div>
+</footer>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath>
+    <symbol id="f-pl" viewBox="0 0 24 24"><rect width="24" height="12" fill="#fff"/><rect y="12" width="24" height="12" fill="#dc143c"/></symbol>
+    <symbol id="f-nl" viewBox="0 0 24 24"><rect width="24" height="8" fill="#ae1c28"/><rect y="8" width="24" height="8" fill="#fff"/><rect y="16" width="24" height="8" fill="#21468b"/></symbol>
+    <symbol id="f-kz" viewBox="0 0 24 24"><rect width="24" height="24" fill="#00afca"/><circle cx="12" cy="10.5" r="3.4" fill="#fec50c"/><path d="M6.5 15.5q5.5 3 11 0" stroke="#fec50c" stroke-width="1.4" fill="none"/></symbol>
+    <symbol id="f-uz" viewBox="0 0 24 24"><rect width="24" height="8" fill="#0099b5"/><rect y="8" width="24" height="8" fill="#fff"/><rect y="16" width="24" height="8" fill="#1eb53a"/><rect y="7.6" width="24" height=".8" fill="#ce1126"/><rect y="15.6" width="24" height=".8" fill="#ce1126"/><circle cx="6" cy="4" r="2.2" fill="#fff"/><circle cx="7" cy="4" r="1.9" fill="#0099b5"/></symbol>
+    <symbol id="f-az" viewBox="0 0 24 24"><rect width="24" height="8" fill="#0092bc"/><rect y="8" width="24" height="8" fill="#e4002b"/><rect y="16" width="24" height="8" fill="#00af66"/><circle cx="11" cy="12" r="2.6" fill="#fff"/><circle cx="11.8" cy="12" r="2.1" fill="#e4002b"/><path fill="#fff" d="m14.6 12 1.6-.55-.95 1.4v-1.7l.95 1.4z"/></symbol>
+  </defs>
+</svg>
+<script>
+{
+  const top = document.getElementById('top');
+  const onScroll = () => top.classList.toggle('solid', scrollY > 20);
+  addEventListener('scroll', onScroll, {passive: true}); onScroll();
+  const menu = document.getElementById('menu'), links = document.getElementById('links');
+  menu.addEventListener('click', () => {
+    const open = menu.getAttribute('aria-expanded') !== 'true';
+    menu.setAttribute('aria-expanded', open); links.classList.toggle('open', open);
+    menu.setAttribute('aria-label', open ? 'Close menu' : 'Open menu');
+    if (open) top.classList.add('solid'); else onScroll();
+  });
+}
+</script>
+<script>
+{
+  // Scale the 1080px slides to the page width
+  const decks = document.querySelectorAll('.deck');
+  const fit = () => decks.forEach(d => {
+    const w = Math.min(d.parentElement.clientWidth, 940);
+    d.style.setProperty('--z', Math.min(1, w / 1080).toFixed(4));
+  });
+  fit(); addEventListener('resize', fit);
+}
+</script>
+<script src="../assets/consent/cookieconsent.umd.js"></script>
+<script src="../assets/consent/consent.js"></script>
+</body>
+</html>
