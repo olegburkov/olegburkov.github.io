@@ -6,7 +6,7 @@
    - Change the measurement ID below. Increase REVISION when you change the cookies or texts:
      every visitor will then be asked again. */
 
-const GA_ID = 'G-YFM2GEV78P';   // <-- your GA4 measurement ID (Admin > Data streams)
+const GA_ID = 'G-XXXXXXXXXX';   // <-- your GA4 measurement ID (Admin > Data streams)
 const REVISION = 1;             // <-- raise by 1 after changing tools, cookies or banner texts
 
 (function () {
@@ -77,7 +77,7 @@ const REVISION = 1;             // <-- raise by 1 after changing tools, cookies 
     },
     language: {
       default: 'en',
-      autoDetect: 'browser',
+      autoDetect: 'document',
       translations: {
         en: {
           consentModal: {
@@ -104,8 +104,8 @@ const REVISION = 1;             // <-- raise by 1 after changing tools, cookies 
         },
         pl: {
           consentModal: {
-            title: 'Czy mogę policzyć Twoją wizytę?',
-            description: 'Chciałbym używać Google Analytics i Leadfeeder, żeby sprawdzać, które strony są przydatne i jakie firmy odwiedzają stronę. Te narzędzia zapisują pliki cookies na Twoim urządzeniu, a dane przetwarzają Google (również w USA) i Leadfeeder. Włączę je tylko za Twoją zgodą. Strona działa tak samo w obu przypadkach, a swój wybór możesz zmienić w każdej chwili w „Ustawieniach cookies” na dole każdej strony.',
+            title: 'Czy mogę policzyć twoją wizytę?',
+            description: 'Chciałbym używać Google Analytics i Leadfeeder, żeby sprawdzać, które strony są przydatne i jakie firmy odwiedzają stronę. Te narzędzia zapisują pliki cookies na twoim urządzeniu, a dane przetwarzają Google (również w USA) i Leadfeeder. Włączę je tylko za twoją zgodą. Strona działa tak samo w obu przypadkach, a swój wybór możesz zmienić w każdej chwili w „Ustawieniach cookies” na dole każdej strony.',
             acceptAllBtn: 'Akceptuję',
             acceptNecessaryBtn: 'Odrzucam',
             showPreferencesBtn: 'Ustawienia',
@@ -119,8 +119,8 @@ const REVISION = 1;             // <-- raise by 1 after changing tools, cookies 
             closeIconLabel: 'Zamknij',
             sections: [
               { description: 'Wybierz, z jakich plików cookies może korzystać ta strona. Swój wybór możesz zmienić w każdej chwili. Szczegóły znajdziesz w <a href="' + LEGAL_PL + '">polityce prywatności</a>.' },
-              { title: 'Niezbędne <span class="pm__badge">Zawsze włączone</span>', description: 'Jeden plik cookie (cc_cookie, 6 miesięcy) zapamiętuje Twój wybór. Bez śledzenia.', linkedCategory: 'necessary' },
-              { title: 'Analityczne', description: 'Google Analytics 4 liczy wizyty i pokazuje, które strony są przydatne. Leadfeeder pokazuje, jakie firmy odwiedzają stronę, na podstawie sieci firmowej, a nie Twojego imienia i nazwiska. Oba narzędzia są wyłączone, dopóki nie wyrazisz zgody.', linkedCategory: 'analytics', cookieTable: cookieTablePL },
+              { title: 'Niezbędne <span class="pm__badge">Zawsze włączone</span>', description: 'Jeden plik cookie (cc_cookie, 6 miesięcy) zapamiętuje twój wybór. Bez śledzenia.', linkedCategory: 'necessary' },
+              { title: 'Analityczne', description: 'Google Analytics 4 liczy wizyty i pokazuje, które strony są przydatne. Leadfeeder pokazuje, jakie firmy odwiedzają stronę, na podstawie sieci firmowej, a nie twojego imienia i nazwiska. Oba narzędzia są wyłączone, dopóki nie wyrazisz zgody.', linkedCategory: 'analytics', cookieTable: cookieTablePL },
               { title: 'Pytania', description: 'Napisz na <a href="mailto:oleg.burkov@gmail.com">oleg.burkov@gmail.com</a>.' }
             ]
           }
