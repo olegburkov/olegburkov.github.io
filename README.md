@@ -90,3 +90,12 @@ https://olegburkov.github.io/legal.html". No consent checkbox is needed for this
 2. Before you click anything, there should be no requests.
 3. Click Reject and refresh: still no requests. In **Application > Cookies** you should see only `cc_cookie`.
 4. Click "Cookie settings" in the footer, turn Analytics on and save: you should now see `gtag/js?id=G-...` and, after a moment, `_ga` cookies.
+
+## Polish version
+
+The Polish site lives in the `pl/` folder and has the same structure as the English one:
+`pl/index.html`, `pl/about.html`, `pl/case-studies.html` and `pl/cases/*.html`.
+The EN/PL switch in the menu links each page to its translation. The legal page (`legal.html`) is shared: it already has both languages.
+
+If you change text on an English page, remember to change the Polish page too.
+The cookie banner follows the language of the page.
