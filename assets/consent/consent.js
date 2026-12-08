@@ -6,7 +6,7 @@
    - Change the measurement ID below. Increase REVISION when you change the cookies or texts:
      every visitor will then be asked again. */
 
-const GA_ID = 'G-XXXXXXXXXX';   // <-- your GA4 measurement ID (Admin > Data streams)
+const TAG_ID = 'GTM-MQT6Q9N6';   // Google Tag Manager container (holds Google Analytics G-YFM2GEV78P and Leadfeeder)
 const REVISION = 1;             // <-- raise by 1 after changing tools, cookies or banner texts
 
 (function () {
@@ -20,17 +20,16 @@ const REVISION = 1;             // <-- raise by 1 after changing tools, cookies 
   window.gtag = gtag;
 
   function loadGA() {
-    if (gaLoaded || GA_ID.indexOf('XXXX') !== -1) return;   // not loaded while the ID is still a placeholder
+    if (gaLoaded || !TAG_ID || TAG_ID.indexOf('XXXX') !== -1) return;   // not loaded without a real ID
     gaLoaded = true;
     gtag('consent', 'default', {
       analytics_storage: 'granted',          // the visitor accepted analytics
       ad_storage: 'denied', ad_user_data: 'denied', ad_personalization: 'denied'
     });
     gtag('js', new Date());
-    gtag('config', GA_ID);
     const s = document.createElement('script');
     s.async = true;
-    s.src = 'https://www.googletagmanager.com/gtag/js?id=' + encodeURIComponent(GA_ID);
+    s.src = 'https://www.googletagmanager.com/gtm.js?id=' + encodeURIComponent(TAG_ID);
     document.head.appendChild(s);
   }
 
