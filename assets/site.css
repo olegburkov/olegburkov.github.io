@@ -388,6 +388,7 @@ a{color:inherit}
 .dive .logo{display:flex;align-items:center;gap:10px;height:40px;margin-bottom:14px}
 .dive .logo img{width:auto;display:block}
 .dive .logo span{font-weight:700;font-size:19px;letter-spacing:-.01em;color:#202830}
+.dive .badge{display:inline-block;vertical-align:middle;margin-left:8px;position:relative;top:-2px;white-space:nowrap;font-family:var(--font-text);padding:6px 10px;border-radius:999px;background:var(--lime);color:var(--ink);font-size:11px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;line-height:1}
 .dive p{margin:0 0 8px;color:var(--muted);font-size:16px;line-height:1.5}
 .dive .go{margin-top:auto;display:inline-flex;align-items:center;gap:6px;font-weight:600;font-size:var(--ui);color:var(--blue)}
 .dive .go .ext{width:15px;height:15px;transition:transform .2s}
