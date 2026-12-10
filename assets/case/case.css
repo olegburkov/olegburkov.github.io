@@ -15,7 +15,7 @@
   --pop:#DDF76A;      
   --serif:"Newsreader",Georgia,serif; --sans:"Inter",system-ui,sans-serif;}
 .deck *{box-sizing:border-box;margin:0;padding:0}
-.deck .card{width:1080px;height:1350px;background:var(--paper);padding:72px 80px 64px;display:flex;flex-direction:column;position:relative;overflow:hidden}
+.deck .card{width:1080px;height:auto;min-height:1350px;background:var(--paper);padding:72px 80px 64px;display:flex;flex-direction:column;position:relative;overflow:hidden}
 .deck .ctop,.deck .cbot{display:flex;justify-content:space-between;font-size:20px;letter-spacing:.08em;text-transform:uppercase;font-weight:500;color:var(--muted)}
 .deck .ctop{padding-bottom:22px;border-bottom:1.5px solid var(--ink)}
 .deck .ctop b{color:var(--ink);font-weight:600}
@@ -110,3 +110,6 @@
 .deck{--z:1;display:flex;flex-direction:column;align-items:center;gap:36px;font-family:var(--sans);color:var(--ink)}
 .deck .card{zoom:var(--z);border-radius:26px;box-shadow:0 40px 80px -40px rgba(15,22,89,.45),0 0 0 1px rgba(15,22,89,.06)}
 .deck .cbot span:last-child:empty{display:none}
+
+/* Polish pages: Spectral (the site serif) has full Polish support; Newsreader stays on English pages */
+.deck:lang(pl){--serif:"Spectral",Georgia,serif}
