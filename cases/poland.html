@@ -1,3 +1,12 @@
+---
+# Page settings for the shared menu and footer (_includes). Do not delete.
+layout: null
+lang: en
+nav: cases
+root: "../"
+site_root: "../"
+alt: "../pl/cases/poland.html"
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -24,26 +33,12 @@
 .deck .cols.big .ticks li{font-size:22px;padding-bottom:18px}
 .deck .handover{font-size:22px}
 </style>
-<link rel="stylesheet" href="../assets/consent/cookieconsent.css">
-<link rel="stylesheet" href="../assets/consent/consent-theme.css">
+<link rel="stylesheet" href="../assets/consent/cookieconsent.css" media="print" onload="this.media=\'all\'">
+<link rel="stylesheet" href="../assets/consent/consent-theme.css" media="print" onload="this.media=\'all\'">
 </head>
 <body>
 
-<header class="top" id="top">
-  <div class="wrap bar">
-    <a class="brand" href="../index.html">Oleg Burkov</a>
-    <nav class="links" id="links" aria-label="Main">
-      <a href="../index.html#help">How I help</a>
-      <a href="../case-studies.html" aria-current="page">Case studies</a>
-      <a href="../about.html">About</a>
-      <a href="https://diacritics.substack.com/">Blog</a>
-      <div class="lang-m" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en">English</a><a href="../pl/cases/poland.html" lang="pl" hreflang="pl">Polski</a></div>
-    </nav>
-    <div class="lang" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en" title="English">EN</a><a href="../pl/cases/poland.html" lang="pl" hreflang="pl" title="Polski">PL</a></div>
-    <a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Let's talk<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
-  </div>
-</header>
+{% include header.html %}
 
 <main>
   <section class="page-hero case-hero">
@@ -57,7 +52,7 @@
           <p class="lead"><strong>Country Manager, owner of the market and its budget.</strong> On a product already in its 13th year and highly popular in Poland.</p>
         </div>
         <figure class="cexhibit">
-          <img class="tall" src="../assets/case/pl-team.jpg" alt="The Poland team at sunset on a Warsaw rooftop, with the Palace of Culture and Science behind them"><figcaption>With the Poland team in Warsaw</figcaption>
+          <img fetchpriority="high" class="tall" src="../assets/case/pl-team.webp" alt="The Poland team at sunset on a Warsaw rooftop, with the Palace of Culture and Science behind them"><figcaption>With the Poland team in Warsaw</figcaption>
           <span class="csticker">Product's 13th year ✦</span>
         </figure>
       </div>
@@ -125,7 +120,7 @@
     <h1 class="sm">A hard market, <span class="mark"><em>moving again.</em></span></h1>
 
     <div class="exhibit" style="margin:36px 0 30px">
-      <div class="duo tall"><img src="../assets/case/pl-creator-1.jpg" alt="Polish creator video: holiday gift list made in Canva"><img src="../assets/case/pl-creator-2.jpg" alt="Polish creator video: making a YouTube thumbnail in Canva"></div>
+      <div class="duo tall"><img loading="lazy" decoding="async" src="../assets/case/pl-creator-1.webp" alt="Polish creator video: holiday gift list made in Canva"><img loading="lazy" decoding="async" src="../assets/case/pl-creator-2.webp" alt="Polish creator video: making a YouTube thumbnail in Canva"></div>
       <p class="cap"><b>Exhibit</b>Polish creator content: a holiday gift list and a thumbnail workflow</p>
     </div>
 
@@ -199,34 +194,7 @@
   </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="brand" href="../index.html">Oleg Burkov</a>
-        <p>Marketing consultant and startup advisor. Market entry and growth for companies building something new.</p>
-      </div>
-      <div>
-        <h3>Site</h3>
-        <ul><li><a href="../index.html#help">How I help</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../about.html">About</a></li><li><a href="https://diacritics.substack.com/">Blog</a></li></ul>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <ul><li><a href="mailto:oleg.burkov@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/oleg-burkov/">LinkedIn</a></li><li><a href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a></li></ul>
-      </div>
-      <div>
-        <h3>Legal</h3>
-        <ul><li><a href="../legal.html">Privacy and cookies</a></li><li><a href="../legal.html#terms">Terms of use</a></li><li><a href="../legal.html#pl">Wersja polska</a></li><li><button class="footbtn" type="button" data-cc="show-preferencesModal">Cookie settings</button></li></ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 Oleg Burkov Semiomarketing</span>
-      <span>ul. Filarecka 13/4, 30-110 Kraków, Poland</span>
-      <span>NIP 6772482976</span>
-      <span>REGON 522911625</span>
-    </div>
-  </div>
-</footer>
+{% include footer.html %}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath>

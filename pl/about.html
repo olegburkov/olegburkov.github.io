@@ -1,3 +1,12 @@
+---
+# Page settings for the shared menu and footer (_includes). Do not delete.
+layout: null
+lang: pl
+nav: about
+root: ""
+site_root: "../"
+alt: "../about.html"
+---
 <!DOCTYPE html>
 
 <html lang="pl">
@@ -14,24 +23,13 @@
 <link as="font" crossorigin="" href="../assets/fonts/spectral-latin-300-normal.woff2" rel="preload" type="font/woff2"/>
 <link href="../assets/fonts/fonts.css" rel="stylesheet"/>
 <link href="../assets/site.css" rel="stylesheet"/>
-<link href="../assets/consent/cookieconsent.css" rel="stylesheet"/>
-<link href="../assets/consent/consent-theme.css" rel="stylesheet"/>
+<link href="../assets/consent/cookieconsent.css" media="print" onload="this.media=\'all\'" rel="stylesheet"/>
+<link href="../assets/consent/consent-theme.css" media="print" onload="this.media=\'all\'" rel="stylesheet"/>
 </head>
 <body>
-<header class="top" id="top">
-<div class="wrap bar">
-<a class="brand" href="index.html">Oleg Burkov</a>
-<nav aria-label="Menu główne" class="links" id="links">
-<a href="index.html#help">Jak pomagam</a>
-<a href="index.html#cases">Case studies</a>
-<a aria-current="page" href="about.html">O mnie</a>
-<div aria-label="Język" class="lang-m" role="group"><a href="../about.html" hreflang="en" lang="en">English</a><a aria-current="true" href="#" hreflang="pl" lang="pl">Polski</a></div>
-</nav>
-<div aria-label="Język" class="lang" role="group"><a href="../about.html" hreflang="en" lang="en" title="English">EN</a><a aria-current="true" href="#" hreflang="pl" lang="pl" title="Polski">PL</a></div>
-<a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Porozmawiajmy<svg aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.6" viewbox="0 0 16 16"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"></path></svg></a>
-<button aria-controls="links" aria-expanded="false" aria-label="Otwórz menu" class="menu" id="menu" type="button"><span></span></button>
-</div>
-</header>
+
+{% include header.html %}
+
 <main>
 <section class="page-hero">
 <div class="wrap about-hero">
@@ -155,7 +153,7 @@
 <section>
 <h3 class="d3">Umiejętności</h3>
 <ul class="tags">
-<li>Wejście na rynek i go-to-market</li><li>Badanie i wielkość rynku</li><li>Pozycjonowanie</li><li>Performance marketing</li><li>SEO</li><li>Optymalizacja w sklepach z aplikacjami (ASO)</li><li>Lifecycle marketing</li><li>Marka i influencerzy</li><li>Budowanie społeczności</li><li>Partnerstwa</li><li>Marketing edukacyjny</li><li>Ceny i płatności</li>
+<li>Wejście na rynek i go-to-market</li><li>Analiza rynku i jego potencjału</li><li>Pozycjonowanie</li><li>Performance marketing</li><li>SEO</li><li>Optymalizacja w sklepach z aplikacjami (ASO)</li><li>Lifecycle marketing</li><li>Marka i influencerzy</li><li>Budowanie społeczności</li><li>Partnerstwa</li><li>Marketing edukacyjny</li><li>Ceny i płatności</li>
 </ul>
 </section>
 <section>
@@ -190,32 +188,9 @@
 </div>
 </section>
 </main>
-<footer class="foot">
-<div class="wrap">
-<div class="foot-grid">
-<div>
-<a class="brand" href="index.html">Oleg Burkov</a>
-<p>Konsultant marketingowy i doradca startupów. Wejście na rynek i wzrost dla firm, które budują coś nowego.</p>
-</div>
-<div>
-<h3>Strona</h3>
-<ul><li><a href="index.html#help">Jak pomagam</a></li><li><a href="case-studies.html">Case studies</a></li><li><a href="about.html">O mnie</a></li><li><a href="https://diacritics.substack.com/">Blog</a></li></ul>
-</div>
-<div>
-<h3>Kontakt</h3>
-<ul><li><a href="mailto:oleg.burkov@gmail.com">E-mail</a></li><li><a href="https://www.linkedin.com/in/oleg-burkov/">LinkedIn</a></li><li><a href="https://olegbv.aidaform.com/website-client-enquiry">Opowiedz o swoim wyzwaniu</a></li></ul>
-</div>
-<div>
-<h3>Informacje prawne</h3>
-<ul><li><a href="../legal.html#pl">Prywatność i cookies</a></li><li><a href="../legal.html#regulamin">Regulamin</a></li><li><a href="../legal.html#en">English version</a></li><li><button class="footbtn" data-cc="show-preferencesModal" type="button">Ustawienia cookies</button></li></ul>
-</div>
-</div>
-<div class="foot-bottom"><span>© 2026 Oleg Burkov Semiomarketing</span>
-<span>ul. Kazimierza Morawskiego 5 lok. 127, 30-102 Kraków, Polska</span>
-<span>NIP 6772482976</span>
-<span>REGON 522911625</span></div>
-</div>
-</footer>
+
+{% include footer.html %}
+
 <script>
 {
   const top = document.getElementById('top');

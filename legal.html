@@ -1,3 +1,12 @@
+---
+# Page settings for the shared menu and footer (_includes). Do not delete.
+layout: null
+lang: en
+nav: none
+root: ""
+site_root: ""
+alt: "#pl"
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -9,25 +18,12 @@
 <link rel="preload" href="assets/fonts/spectral-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/consent/cookieconsent.css">
-<link rel="stylesheet" href="assets/consent/consent-theme.css">
+<link rel="stylesheet" href="assets/consent/cookieconsent.css" media="print" onload="this.media=\'all\'">
+<link rel="stylesheet" href="assets/consent/consent-theme.css" media="print" onload="this.media=\'all\'">
 </head>
 <body>
 
-<header class="top" id="top">
-  <div class="wrap bar">
-    <a class="brand" href="index.html">Oleg Burkov</a>
-    <nav class="links" id="links" aria-label="Main">
-      <a href="index.html#help">How I help</a>
-      <a href="case-studies.html">Case studies</a>
-      <a href="about.html">About</a>
-      <div class="lang-m" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en">English</a><a href="#pl" lang="pl" hreflang="pl">Polski</a></div>
-    </nav>
-    <div class="lang" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en" title="English">EN</a><a href="#pl" lang="pl" hreflang="pl" title="Polski">PL</a></div>
-    <a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Let's talk<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
-  </div>
-</header>
+{% include header.html %}
 
 <main>
   <section class="page-hero">
@@ -72,7 +68,7 @@
           <p>This website is run by me, Oleg Burkov, as a sole trader. I am the controller of your personal data under the EU General Data Protection Regulation (GDPR).</p>
           <dl class="biz">
             <dt>Business name</dt><dd>Oleg Burkov Semiomarketing</dd>
-            <dt>Address</dt><dd>ul. Kazimierza Morawskiego 5 lok. 127, 30-102, Kraków, Poland</dd>
+            <dt>Address</dt><dd>ul. Kazimierza Morawskiego 5/127, 30-102 Kraków, Poland</dd>
             <dt>NIP (tax ID)</dt><dd>6772482976</dd>
             <dt>REGON</dt><dd>522911625</dd>
             <dt>Email</dt><dd><a href="mailto:oleg.burkov@gmail.com">oleg.burkov@gmail.com</a></dd>
@@ -149,7 +145,7 @@
           <p>Tę stronę prowadzę ja, Oleg Burkov, w ramach jednoosobowej działalności gospodarczej. Jestem administratorem Twoich danych osobowych w rozumieniu RODO (ogólnego rozporządzenia o ochronie danych).</p>
           <dl class="biz">
             <dt>Firma</dt><dd>Oleg Burkov Semiomarketing</dd>
-            <dt>Adres</dt><dd>ul. Kazimierza Morawskiego 5 lok. 127, 30-102 Kraków</dd>
+            <dt>Adres</dt><dd>ul. Kazimierza Morawskiego 5/127, 30-102 Kraków</dd>
             <dt>NIP</dt><dd>6772482976</dd>
             <dt>REGON</dt><dd>522911625</dd>
             <dt>E-mail</dt><dd><a href="mailto:oleg.burkov@gmail.com">oleg.burkov@gmail.com</a></dd>
@@ -221,34 +217,7 @@
 
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="brand" href="index.html">Oleg Burkov</a>
-        <p>Marketing consultant and startup advisor. Market entry and growth for companies building something new.</p>
-      </div>
-      <div>
-        <h3>Site</h3>
-        <ul><li><a href="index.html#help">How I help</a></li><li><a href="case-studies.html">Case studies</a></li><li><a href="about.html">About</a></li></ul>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <ul><li><a href="mailto:oleg.burkov@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/oleg-burkov/">LinkedIn</a></li><li><a href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a></li></ul>
-      </div>
-      <div>
-        <h3>Legal</h3>
-        <ul><li><a href="legal.html">Privacy and cookies</a></li><li><a href="legal.html#terms">Terms of use</a></li><li><a href="legal.html#pl">Wersja polska</a></li><li><button class="footbtn" type="button" data-cc="show-preferencesModal">Cookie settings</button></li></ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 Oleg Burkov Semiomarketing</span>
-      <span>ul. Kazimierza Morawskiego 5 lok. 127, 30-1020 Kraków, Poland</span>
-      <span>NIP 6772482976</span>
-      <span>REGON 522911625</span>
-    </div>
-  </div>
-</footer>
+{% include footer.html %}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath>

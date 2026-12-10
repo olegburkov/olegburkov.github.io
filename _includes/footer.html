@@ -1,0 +1,80 @@
+{% comment -%}
+  FOOTER, shared by every page.
+  Business details: edit them once here, in the "Business details" block.
+  Words: the first block is Polish, the second is English.
+{%- endcomment -%}
+{%- comment -%} ===== Business details ===== {%- endcomment -%}
+{%- assign biz_name = "Oleg Burkov Semiomarketing" -%}
+{%- assign biz_street = "ul. Kazimierza Morawskiego 5/127, 30-102 Kraków" -%}
+{%- assign biz_nip = "6772482976" -%}
+{%- assign biz_regon = "522911625" -%}
+{%- assign biz_year = "2026" -%}
+{%- assign email = "oleg.burkov@gmail.com" -%}
+{%- assign linkedin = "https://www.linkedin.com/in/oleg-burkov/" -%}
+{%- assign enquiry = "https://olegbv.aidaform.com/website-client-enquiry" -%}
+{%- comment -%} ===== Words ===== {%- endcomment -%}
+{%- assign pl = false -%}{%- if page.lang == "pl" -%}{%- assign pl = true -%}{%- endif -%}
+{%- assign r = page.root -%}
+{%- if pl -%}
+  {%- assign t_tagline = "Konsultant marketingowy i doradca startupów. Wejście na rynek i wzrost dla firm, które budują coś nowego." -%}
+  {%- assign t_country = "Polska" -%}
+  {%- assign t_site = "Strona" -%}
+  {%- assign t_help = "Jak pomagam" -%}
+  {%- assign t_cases = "Case studies" -%}
+  {%- assign t_about = "O mnie" -%}
+  {%- assign t_contact = "Kontakt" -%}
+  {%- assign t_email = "E-mail" -%}
+  {%- assign t_enquiry = "Opowiedz o swoim wyzwaniu" -%}
+  {%- assign t_legal = "Informacje prawne" -%}
+  {%- assign t_privacy = "Prywatność i cookies" -%}
+  {%- assign t_terms = "Regulamin" -%}
+  {%- assign t_other = "English version" -%}
+  {%- assign t_cookies = "Ustawienia cookies" -%}
+  {%- assign a_privacy = "legal.html#pl" -%}{%- assign a_terms = "legal.html#regulamin" -%}{%- assign a_other = "legal.html#en" -%}
+{%- else -%}
+  {%- assign t_tagline = "Marketing consultant and startup advisor. Market entry and growth for companies building something new." -%}
+  {%- assign t_country = "Poland" -%}
+  {%- assign t_site = "Site" -%}
+  {%- assign t_help = "How I help" -%}
+  {%- assign t_cases = "Case studies" -%}
+  {%- assign t_about = "About" -%}
+  {%- assign t_contact = "Contact" -%}
+  {%- assign t_email = "Email" -%}
+  {%- assign t_enquiry = "Share your growth challenge" -%}
+  {%- assign t_legal = "Legal" -%}
+  {%- assign t_privacy = "Privacy and cookies" -%}
+  {%- assign t_terms = "Terms of use" -%}
+  {%- assign t_other = "Wersja polska" -%}
+  {%- assign t_cookies = "Cookie settings" -%}
+  {%- assign a_privacy = "legal.html" -%}{%- assign a_terms = "legal.html#terms" -%}{%- assign a_other = "legal.html#pl" -%}
+{%- endif -%}
+{%- comment -%} The legal page is shared by both languages and sits in the main folder. {%- endcomment -%}
+{%- assign lr = page.site_root | default: r -%}
+<footer class="foot">
+  <div class="wrap">
+    <div class="foot-grid">
+      <div>
+        <a class="brand" href="{{ r }}index.html">Oleg Burkov</a>
+        <p>{{ t_tagline }}</p>
+      </div>
+      <div>
+        <h3>{{ t_site }}</h3>
+        <ul><li><a href="{{ r }}index.html#help">{{ t_help }}</a></li><li><a href="{{ r }}case-studies.html">{{ t_cases }}</a></li><li><a href="{{ r }}about.html">{{ t_about }}</a></li></ul>
+      </div>
+      <div>
+        <h3>{{ t_contact }}</h3>
+        <ul><li><a href="mailto:{{ email }}">{{ t_email }}</a></li><li><a href="{{ linkedin }}">LinkedIn</a></li><li><a href="{{ enquiry }}">{{ t_enquiry }}</a></li></ul>
+      </div>
+      <div>
+        <h3>{{ t_legal }}</h3>
+        <ul><li><a href="{{ lr }}{{ a_privacy }}">{{ t_privacy }}</a></li><li><a href="{{ lr }}{{ a_terms }}">{{ t_terms }}</a></li><li><a href="{{ lr }}{{ a_other }}">{{ t_other }}</a></li><li><button class="footbtn" type="button" data-cc="show-preferencesModal">{{ t_cookies }}</button></li></ul>
+      </div>
+    </div>
+    <div class="foot-bottom">
+      <span>© {{ biz_year }} {{ biz_name }}</span>
+      <span>{{ biz_street }}, {{ t_country }}</span>
+      <span>NIP {{ biz_nip }}</span>
+      <span>REGON {{ biz_regon }}</span>
+    </div>
+  </div>
+</footer>

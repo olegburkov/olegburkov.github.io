@@ -1,3 +1,12 @@
+---
+# Page settings for the shared menu and footer (_includes). Do not delete.
+layout: null
+lang: en
+nav: cases
+root: "../"
+site_root: "../"
+alt: "../pl/cases/netherlands.html"
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -19,26 +28,12 @@
 .deck #c1 .lbl{margin-top:8px}
 .deck #c1 .stat{padding-top:20px}
 </style>
-<link rel="stylesheet" href="../assets/consent/cookieconsent.css">
-<link rel="stylesheet" href="../assets/consent/consent-theme.css">
+<link rel="stylesheet" href="../assets/consent/cookieconsent.css" media="print" onload="this.media=\'all\'">
+<link rel="stylesheet" href="../assets/consent/consent-theme.css" media="print" onload="this.media=\'all\'">
 </head>
 <body>
 
-<header class="top" id="top">
-  <div class="wrap bar">
-    <a class="brand" href="../index.html">Oleg Burkov</a>
-    <nav class="links" id="links" aria-label="Main">
-      <a href="../index.html#help">How I help</a>
-      <a href="../case-studies.html" aria-current="page">Case studies</a>
-      <a href="../about.html">About</a>
-      <a href="https://diacritics.substack.com/">Blog</a>
-      <div class="lang-m" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en">English</a><a href="../pl/cases/netherlands.html" lang="pl" hreflang="pl">Polski</a></div>
-    </nav>
-    <div class="lang" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en" title="English">EN</a><a href="../pl/cases/netherlands.html" lang="pl" hreflang="pl" title="Polski">PL</a></div>
-    <a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Let's talk<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
-  </div>
-</header>
+{% include header.html %}
 
 <main>
   <section class="page-hero case-hero">
@@ -52,7 +47,7 @@
           <p class="lead"><strong>More results at a lower cost, every month.</strong> Growth marketing owner for the market, rebuilt from zero.</p>
         </div>
         <figure class="cexhibit">
-          <img src="../assets/case/nl-creatives.jpg" alt="Localised Dutch ad creatives for King's Day and Father's Day"><figcaption>Local seasonal creatives made for the Dutch market</figcaption>
+          <img fetchpriority="high" src="../assets/case/nl-creatives.webp" alt="Localised Dutch ad creatives for King's Day and Father's Day"><figcaption>Local seasonal creatives made for the Dutch market</figcaption>
           <span class="csticker">Part-time project ✦</span>
         </figure>
       </div>
@@ -95,7 +90,7 @@
     <h1 class="sm">Small tests, local content, <span class="mark"><em>fast loops.</em></span></h1>
 
     <div class="exhibit" style="margin:40px 0 34px">
-      <img style="height:360px;object-fit:cover;object-position:50% 35%" src="../assets/case/nl-ugc.jpg" alt="Three bespoke UGC video ads in Dutch">
+      <img loading="lazy" decoding="async" style="height:360px;object-fit:cover;object-position:50% 35%" src="../assets/case/nl-ugc.webp" alt="Three bespoke UGC video ads in Dutch">
       <p class="cap"><b>Exhibit</b>Bespoke UGC video ads, made with local talent</p>
     </div>
 
@@ -163,7 +158,7 @@
     <h1 class="sm" style="font-size:66px">From restart to a plan <span class="mark"><em>that scales.</em></span></h1>
 
     <div class="exhibit" style="margin:36px 0 28px">
-      <img src="../assets/case/nl-pillars.jpg" alt="Four principles of the 2026 strategy: launch fully, high-quality creatives, monetisation first, efficiency over reach">
+      <img loading="lazy" decoding="async" src="../assets/case/nl-pillars.webp" alt="Four principles of the 2026 strategy: launch fully, high-quality creatives, monetisation first, efficiency over reach">
       <p class="cap"><b>Exhibit</b>My 2026 strategy for the market: paid upgrades first, local creatives, efficiency over reach</p>
     </div>
 
@@ -216,34 +211,7 @@
   </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="brand" href="../index.html">Oleg Burkov</a>
-        <p>Marketing consultant and startup advisor. Market entry and growth for companies building something new.</p>
-      </div>
-      <div>
-        <h3>Site</h3>
-        <ul><li><a href="../index.html#help">How I help</a></li><li><a href="../case-studies.html">Case studies</a></li><li><a href="../about.html">About</a></li><li><a href="https://diacritics.substack.com/">Blog</a></li></ul>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <ul><li><a href="mailto:oleg.burkov@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/oleg-burkov/">LinkedIn</a></li><li><a href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a></li></ul>
-      </div>
-      <div>
-        <h3>Legal</h3>
-        <ul><li><a href="../legal.html">Privacy and cookies</a></li><li><a href="../legal.html#terms">Terms of use</a></li><li><a href="../legal.html#pl">Wersja polska</a></li><li><button class="footbtn" type="button" data-cc="show-preferencesModal">Cookie settings</button></li></ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 Oleg Burkov Semiomarketing</span>
-      <span>ul. Filarecka 13/4, 30-110 Kraków, Poland</span>
-      <span>NIP 6772482976</span>
-      <span>REGON 522911625</span>
-    </div>
-  </div>
-</footer>
+{% include footer.html %}
 <svg width="0" height="0" style="position:absolute" aria-hidden="true">
   <defs>
     <clipPath id="cc" clipPathUnits="objectBoundingBox"><circle cx=".5" cy=".5" r=".5"/></clipPath>

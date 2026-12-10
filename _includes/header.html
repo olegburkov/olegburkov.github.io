@@ -1,0 +1,52 @@
+{% comment -%}
+  TOP MENU, shared by every page.
+  Edit the words below. The first value is English, the second is Polish.
+  To add a menu link, copy one <a ...> line in the menu and change it.
+{%- endcomment -%}
+{%- assign pl = false -%}{%- if page.lang == "pl" -%}{%- assign pl = true -%}{%- endif -%}
+{%- assign r = page.root -%}
+{%- if pl -%}
+  {%- assign t_help = "Jak pomagam" -%}
+  {%- assign t_cases = "Case studies" -%}
+  {%- assign t_about = "O mnie" -%}
+  {%- assign t_cta = "Porozmawiajmy" -%}
+  {%- assign t_main = "Menu główne" -%}
+  {%- assign t_lang = "Język" -%}
+  {%- assign t_open = "Otwórz menu" -%}
+{%- else -%}
+  {%- assign t_help = "How I help" -%}
+  {%- assign t_cases = "Case studies" -%}
+  {%- assign t_about = "About" -%}
+  {%- assign t_cta = "Let's talk" -%}
+  {%- assign t_main = "Main" -%}
+  {%- assign t_lang = "Language" -%}
+  {%- assign t_open = "Open menu" -%}
+{%- endif -%}
+{%- assign enquiry = "https://olegbv.aidaform.com/website-client-enquiry" -%}
+{%- if page.nav == "home" -%}
+  {%- assign u_home = "#top" -%}{%- assign u_help = "#help" -%}{%- assign u_cases = "#cases" -%}
+{%- else -%}
+  {%- assign u_home = r | append: "index.html" -%}{%- assign u_help = r | append: "index.html#help" -%}{%- assign u_cases = r | append: "case-studies.html" -%}
+{%- endif -%}
+<header class="top" id="top">
+  <div class="wrap bar">
+    <a class="brand" href="{{ u_home }}">Oleg Burkov</a>
+    <nav class="links" id="links" aria-label="{{ t_main }}">
+      <a href="{{ u_help }}">{{ t_help }}</a>
+      <a href="{{ u_cases }}"{% if page.nav == "cases" %} aria-current="page"{% endif %}>{{ t_cases }}</a>
+      <a href="{{ r }}about.html"{% if page.nav == "about" %} aria-current="page"{% endif %}>{{ t_about }}</a>
+      {%- if pl %}
+      <div class="lang-m" role="group" aria-label="{{ t_lang }}"><a href="{{ page.alt }}" lang="en" hreflang="en">English</a><a href="#" aria-current="true" lang="pl" hreflang="pl">Polski</a></div>
+      {%- else %}
+      <div class="lang-m" role="group" aria-label="{{ t_lang }}"><a href="#" aria-current="true" lang="en" hreflang="en">English</a><a href="{{ page.alt }}" lang="pl" hreflang="pl">Polski</a></div>
+      {%- endif %}
+    </nav>
+    {%- if pl %}
+    <div class="lang" role="group" aria-label="{{ t_lang }}"><a href="{{ page.alt }}" lang="en" hreflang="en" title="English">EN</a><a href="#" aria-current="true" lang="pl" hreflang="pl" title="Polski">PL</a></div>
+    {%- else %}
+    <div class="lang" role="group" aria-label="{{ t_lang }}"><a href="#" aria-current="true" lang="en" hreflang="en" title="English">EN</a><a href="{{ page.alt }}" lang="pl" hreflang="pl" title="Polski">PL</a></div>
+    {%- endif %}
+    <a class="cta" href="{{ enquiry }}">{{ t_cta }}<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
+    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="{{ t_open }}"><span></span></button>
+  </div>
+</header>

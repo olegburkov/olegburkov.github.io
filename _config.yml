@@ -1,0 +1,4 @@
+# GitHub Pages settings. The site is plain HTML; Jekyll only fills in the shared
+# menu and footer from the _includes folder.
+exclude:
+  - README.md

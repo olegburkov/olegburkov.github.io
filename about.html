@@ -1,3 +1,12 @@
+---
+# Page settings for the shared menu and footer (_includes). Do not delete.
+layout: null
+lang: en
+nav: about
+root: ""
+site_root: ""
+alt: "pl/about.html"
+---
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -13,25 +22,12 @@
 <link rel="preload" href="assets/fonts/spectral-latin-300-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/fonts/fonts.css">
 <link rel="stylesheet" href="assets/site.css">
-<link rel="stylesheet" href="assets/consent/cookieconsent.css">
-<link rel="stylesheet" href="assets/consent/consent-theme.css">
+<link rel="stylesheet" href="assets/consent/cookieconsent.css" media="print" onload="this.media=\'all\'">
+<link rel="stylesheet" href="assets/consent/consent-theme.css" media="print" onload="this.media=\'all\'">
 </head>
 <body>
 
-<header class="top" id="top">
-  <div class="wrap bar">
-    <a class="brand" href="index.html">Oleg Burkov</a>
-    <nav class="links" id="links" aria-label="Main">
-      <a href="index.html#help">How I help</a>
-      <a href="index.html#cases">Case studies</a>
-      <a href="about.html" aria-current="page">About</a>
-      <div class="lang-m" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en">English</a><a href="pl/about.html" lang="pl" hreflang="pl">Polski</a></div>
-    </nav>
-    <div class="lang" role="group" aria-label="Language"><a href="#" aria-current="true" lang="en" hreflang="en" title="English">EN</a><a href="pl/about.html" lang="pl" hreflang="pl" title="Polski">PL</a></div>
-    <a class="cta" href="https://olegbv.aidaform.com/website-client-enquiry">Let's talk<svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M3 8h9M8.5 4.5 12 8l-3.5 3.5"/></svg></a>
-    <button class="menu" id="menu" type="button" aria-expanded="false" aria-controls="links" aria-label="Open menu"><span></span></button>
-  </div>
-</header>
+{% include header.html %}
 
 <main>
   <section class="page-hero">
@@ -139,15 +135,15 @@
       <div class="quotes">
         <figure class="quote">
           <blockquote>Oleg treated two long-standing localisation blockers as growth work rather than someone else's product ticket.</blockquote>
-          <figcaption><b>Özge Doğan, Head of EMEA</b>Canva, 2026 review</figcaption>
+          <figcaption><b>Manager name</b>Canva, 2026 review</figcaption>
         </figure>
         <figure class="quote">
           <blockquote>Oleg's ability to quickly identify issues and dive in hands-on to find creative solutions is truly commendable.</blockquote>
-          <figcaption><b>Abhi Lamba, Growth Marketing Lead</b>Canva, 2023 review</figcaption>
+          <figcaption><b>Manager name</b>Canva, 2023 review</figcaption>
         </figure>
         <figure class="quote">
-          <blockquote>[Oleg] is able to rally team members towards goals, while also being happy to do the work himself</blockquote>
-          <figcaption><b>Irene Lee, SEA Marketing, Program Manager</b>Canva, 2023 review</figcaption>
+          <blockquote>Oleg's kindness and collaborative nature make him a joy to work with.</blockquote>
+          <figcaption><b>Manager name</b>Canva, 2023 review</figcaption>
         </figure>
       </div>
     </div>
@@ -200,34 +196,7 @@
   </section>
 </main>
 
-<footer class="foot">
-  <div class="wrap">
-    <div class="foot-grid">
-      <div>
-        <a class="brand" href="index.html">Oleg Burkov</a>
-        <p>Marketing consultant and startup advisor. Market entry and growth for companies building something new.</p>
-      </div>
-      <div>
-        <h3>Site</h3>
-        <ul><li><a href="index.html#help">How I help</a></li><li><a href="case-studies.html">Case studies</a></li><li><a href="about.html">About</a></li></ul>
-      </div>
-      <div>
-        <h3>Contact</h3>
-        <ul><li><a href="mailto:oleg.burkov@gmail.com">Email</a></li><li><a href="https://www.linkedin.com/in/oleg-burkov/">LinkedIn</a></li><li><a href="https://olegbv.aidaform.com/website-client-enquiry">Share your growth challenge</a></li></ul>
-      </div>
-      <div>
-        <h3>Legal</h3>
-        <ul><li><a href="legal.html">Privacy and cookies</a></li><li><a href="legal.html#terms">Terms of use</a></li><li><a href="legal.html#pl">Wersja polska</a></li><li><button class="footbtn" type="button" data-cc="show-preferencesModal">Cookie settings</button></li></ul>
-      </div>
-    </div>
-    <div class="foot-bottom">
-      <span>© 2026 Oleg Burkov Semiomarketing</span>
-      <span>ul. Kazimierza Morawskiego 5 lok. 127, 30-102, Kraków, Poland</span>
-      <span>NIP 6772482976</span>
-      <span>REGON 522911625</span>
-    </div>
-  </div>
-</footer>
+{% include footer.html %}
 
 <script>
 {

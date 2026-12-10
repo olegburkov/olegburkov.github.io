@@ -1,7 +1,7 @@
 # olegburkov.github.io
 
 Website of Oleg Burkov, marketing consultant and startup advisor.
-Plain HTML and CSS. No build step. All fonts are self-hosted (no Google Fonts).
+Plain HTML and CSS. GitHub Pages (Jekyll) adds the shared menu and footer to every page when it publishes. All fonts are self-hosted (no Google Fonts).
 
 ## Folder structure
 
@@ -17,7 +17,24 @@ Plain HTML and CSS. No build step. All fonts are self-hosted (no Google Fonts).
 | `assets/case/` | Case study slides: styles, photos and their own fonts (Newsreader, Inter) |
 | `assets/consent/` | Cookie banner (CookieConsent v3, MIT licence) and the Google Analytics loader in `consent.js` |
 | `assets/logos/` | Logos for the Deep dives tiles on the About page |
-| `.nojekyll` | Tells GitHub Pages to publish the files as they are |
+| `_includes/header.html` | Top menu, shared by every page (English and Polish) |
+| `_includes/footer.html` | Footer, shared by every page, with the business details |
+| `_config.yml` | GitHub Pages settings. Leave as it is |
+| `pl/` | Polish versions of the pages |
+
+## Change the menu or the footer
+
+The menu and the footer live in two files. Edit them once, and every page changes.
+
+- **Menu:** `_includes/header.html`. The menu words in English and Polish are at the top of the file. The links are in the `<nav>` block.
+- **Footer:** `_includes/footer.html`. The **Business details** block at the top has the company name, address, NIP, REGON and year. The footer words in both languages come right after it.
+
+To edit on GitHub: open the file, click the pencil icon, change the text between the quotes, and click **Commit changes**. The site updates in 1 to 2 minutes.
+
+Rules:
+- Every page starts with a short settings block between two `---` lines (language, active menu item, paths). Do not delete it.
+- Pages show `{% include header.html %}` and `{% include footer.html %}` where the menu and footer go. Do not delete these lines.
+- There must be **no** `.nojekyll` file in the repository. If there is one, GitHub publishes the pages without the menu and footer.
 
 ## How the fonts work
 
@@ -53,13 +70,12 @@ All fonts use the SIL Open Font License 1.1: free for commercial use, and the li
 
 ## Add a new case study
 
-Copy one of the files in `cases/`, change the content, then add a card to `case-studies.html` and to the carousel on `index.html`. In the carousel, each card sits between `<!-- CASE: name -->` and `<!-- /CASE -->`, so you can move whole blocks to change the order.
+Copy one of the files in `cases/`, change the content (keep the settings block at the top, and change `alt` to the Polish page's path, or to `"#"` if there is none yet), then add a card to `case-studies.html` and to the carousel on `index.html`. In the carousel, each card sits between `<!-- CASE: name -->` and `<!-- /CASE -->`, so you can move whole blocks to change the order.
 
 ## Google Analytics, Leadfeeder and the cookie banner
 
-**Turn analytics on.** Open `assets/consent/consent.js` and replace `G-XXXXXXXXXX` in the line
-`const GA_ID = 'G-XXXXXXXXXX';` with your measurement ID (Google Analytics > Admin > Data streams > your stream).
-While the placeholder is there, nothing loads.
+**Analytics.** `assets/consent/consent.js` loads the Google Tag Manager container `GTM-MQT6Q9N6` (line `const TAG_ID = ...`).
+The container holds the Google Analytics tag (G-YFM2GEV78P) and Leadfeeder. Do not add the G- ID or any Google snippet to the pages.
 
 **How it works.**
 - On the first visit, the banner asks for consent. Accept and Reject have the same weight, as Polish and EU rules expect.
